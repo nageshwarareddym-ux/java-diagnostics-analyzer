@@ -1,0 +1,8 @@
+ num     #instances         #bytes  class name (module)
+-------------------------------------------------------
+   1:          1500        1228800  [B (java.base)
+   2:          3000         288000  java.lang.String (java.base)
+   3:           400         204800  example.PaymentEvent
+   4:          1000          64000  java.util.HashMap$Node (java.base)
+   5:           200          32000  [Ljava.lang.Object; (java.base)
+Total          6100        1817600
